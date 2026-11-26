@@ -25,3 +25,5 @@
 3. 下一步在同一线路下按顺序逐题运行 mpmath 四题链，对照纯 Pi、A4 和 StateSystem。重点记录任务切换后更新是否到达 Agent、是否被用在行动中，以及读取、诊断和额度中断带来的开销。模型调用须遵守项目授权。
 
 状态组织、数据结构和机制选择保持开放。自动标记失效、证据范围表达、独立验收和行动提醒是候选手段。DSH 提供机制与案例参考，LongHorizon-Harness 提供分离执行与验证的先例。旧 [Change Graph 设计](../../history/design/change-graph-task-state/)供追溯和比较，旧任务状态架构与接续安排已退出主线。
+
+[StateSystem 构建方向切口 3 结案](../../history/construction/statesystem-v0.2.0-scope-mvp.md) · **CLOSED (STOP-LOSS)**。原冻结规格、阴性结果与轨迹索引已归档。
