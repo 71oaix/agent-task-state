@@ -36,7 +36,7 @@
 | [架构审阅稿 v0.3](../../history/design-v0.3.md)及[Agent 接手说明](../../history/design-v0.3-agent-notes.md) | 2026-10-11用户要求按读者拆分，助手重构 v0.2 表达 | 同一架构的两类阅读入口；设计草案，非新增效果证据或实现批准 |
 | [前版 v0.2](../../history/design-v0.2.md)及[对话吸取记录](../../history/database-resilience-discussion.md) | 2026-10-10指定对话接口返回五轮；用户复制全文七轮，后续分段读完并纠正遗漏，校验值见吸取记录 | 历史设计与来源记录，内容保留；非原文论文核验或效果证据 |
 | [设计前版 v0.1](../../history/design-v0.1.md) | 2026-10-10用户要求初步设计；本地提交 b12d0f2 | 内容不覆盖，作为逐版讨论基线保留 |
-| [研究项目与五份研究文档](../../history/research-directory-readme.md) | 原工作树固定提交 `0672238b3f96e01443997f9125d58249bcac29e5`，2026-10-09 纳入本目录；官方外部证据见[来源清单](../research/change-graph-task-state/source-inventory.md) | 助手维护，用户决定研究投入；近邻核验及手工实例，不是运行结果 |
+| [研究项目与五份研究文档](../../history/research-directory-readme.md) | 原工作树固定提交 `0672238b3f96e01443997f9125d58249bcac29e5`，2026-10-09 纳入本目录；官方外部证据见[来源清单](../design/change-graph-task-state/source-inventory.md) | 助手维护，用户决定研究投入；近邻核验及手工实例，不是运行结果 |
 | [阶段性总结与设计假设](../research/change-graph-task-state/design-hypothesis.md) | 原主工作区 `81ba115` 中已有文档，用户讨论总结，2026-10-09 | 现行设计假设。问题卡是当时的记录，在 history/ |
 | 用户六论文总结（本机未跟踪；当前检出没有） | 分区前未跟踪的用户笔记，2026-10-09 原文迁移，内容不改；保持本地未跟踪，不随本次提交 | 用户已有比较笔记，未在本次重新核验论文事实 |
 | 现行研究文档与离线检查器 | 2026-11-06 统一到本项目目录，来源为 `codex/task-state-activity-research` 的 `c26edbc`（2026-11-01） | 旧检出 `artifacts/worktrees/task-state-activities/` 保留供追溯，现行入口见[项目 README](../../README.md) |

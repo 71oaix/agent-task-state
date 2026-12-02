@@ -1,0 +1,6 @@
+artifacts/
+__pycache__/
+overnight-state.json
+overnight.lock
+LIVE_PROGRESS.md
+overnight-summary.json

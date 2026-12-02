@@ -7,7 +7,7 @@
 
 任务与两次用户修订来自官方固定版本；下面的页面观察、Change、断点与 View 是本项目手工构造的表示实例，**不是作者发布的执行轨迹，也不是恢复实验结果**。本轮没有启动网站、浏览器 agent 或模型。
 
-源版本：HenryPengZou/InterruptBench，commit `17da111e4858b93c0cab1d88f85e1735fbd1d423`，核对日期 2026-10-09。论文与发表口径见[来源清单](../docs/research/change-graph-task-state/source-inventory.md#2026-10-09-首轮核验记录)。
+源版本：HenryPengZou/InterruptBench，commit `17da111e4858b93c0cab1d88f85e1735fbd1d423`，核对日期 2026-10-09。论文与发表口径见[来源清单](../design/change-graph-task-state/source-inventory.md#2026-10-09-首轮核验记录)。
 
 | 来源 ID | 官方固定文件及字段 | 本例可据此确认什么 |
 |---|---|---|

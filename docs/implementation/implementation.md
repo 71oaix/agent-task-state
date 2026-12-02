@@ -1,6 +1,6 @@
 # 项目语义状态研究的现有实现
 
-当前实验环境包含原生 Pi、作者版 StateHarness A4 和 StateSystem v0.1.0。后两组在同一 Pi 底座上比较状态维护方式。现行目标见[研究意图](../intention/intention.md)，待验证的行为见[规格入口](../specification/specification.md)。
+实验环境基于 Pi，支持纯净 Pi、作者版 StateHarness 和多代 StateSystem。两条运行线路共享冻结样本与评分口径，各自保存配置和回执。现行目标见[研究意图](../intention/intention.md)，实验条件见[规格入口](../specification/specification.md)。
 
 ## 可复用积累
 
@@ -18,7 +18,8 @@
 
 Meltano 三题链用于环境和评分校准，已用上游参考补丁验证三个检查点。公开 ChainSWE 主样本和备用样本已[冻结](../../experiments/chainswe-baseline/sample-v1.json)，Dulwich 和 mpmath 已完成首轮 A0/A4 探查。作者版 A4 运行作者的原始 hook 与协议，通过 Pi 适配工具事件和诊断请求，详见[实验记录](../../experiments/chainswe-baseline/state-maintenance-pilot.md)。
 
-本地 Qwen3.5-9B 已用于启动和工具校准。第一批逐题运行使用 DeepSeek 官方 API。为控制实验成本，当前复跑使用 Magpie 转发的 OpenCode Zen 免费模型 `opencode-zen/deepseek-v4.1-flash-free`。隔离运行器按线路记录结果，额度中断保留补丁和日志，评分与会话完成状态单独记录。
+- [官方线路整链运行器](../../experiments/chainswe-fullchain/README.md)支持 `continue` 和 `fresh`，记录每题代码树、补丁、轨迹及独立禁网评分。历史在线回执固定为官方 DeepSeek，启动需要另行批准。
+- [实验室 GPU 运行器](../../experiments/chainswe-magpie-sprint/README.md)在同一套评分底座上运行本地 Qwen3.8-27B。它保存实际采样参数和按题回执，独立标定目录还保存原始推理分片。Magpie 免费路由及 Qwen3.5-9B 属于早期校准。
 
 公开基准的本地材料、原始日志、补丁和冻结扩展存放于 `evidence/`。StateSystem 的本地操作入口位于 `evidence/pi-baseline/statesystem/README.md`，版本与运行输出独立存放。LHTB 已核对任务配置，Harbor 运行待验收。
 
@@ -28,6 +29,6 @@ Meltano 三题链用于环境和评分校准，已用上游参考补丁验证三
 
 ## 新方向的实现缺口
 
-当前机制证据覆盖同一题里状态写入后能否读到最新内容。跨题维护、历史知识复用、Agent 是否主动沿链接读取以及额外读取开销，需要完整链对照。v0.1.0 的任务模板还有一条沿用自作者版的同步说明，应随下一版本更正。更广泛的构建和使用机制仍按[实验协议](../specification/specification.md#实施顺序与开放设计)逐步探索。
+v0.1.0 的链接与归档保留为基线。新版增加文件或符号锚定的即时投影，以及可执行见证的交卷检查。离线烟测覆盖了两条路径，实验室整链的自主登记未激活见证，已有结果仍不足以估计日常跨题维护收益。机制演进和运行终态查[单题与整链证据](../../experiments/chainswe-fullchain/HANDOVER_INDEX.md)。
 
 代码与操作约束见 [tools/AGENTS.md](../../tools/AGENTS.md)。研究记录在 [experiments/](../../experiments/)，历史设计与交接在 [history/](../../history/)。

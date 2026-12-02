@@ -19,7 +19,7 @@
 
 ## 已经有什么，不能再声称什么
 
-直接覆盖见[近邻核验](neighbor-review.md)，来源与发表状态见[来源清单](../docs/research/change-graph-task-state/source-inventory.md#2026-10-09-首轮核验记录)。
+直接覆盖见[近邻核验](neighbor-review.md)，来源与发表状态见[来源清单](../design/change-graph-task-state/source-inventory.md#2026-10-09-首轮核验记录)。
 
 - InfiAgent、SKILL.state 已把持久状态与 Context 分开。
 - MAGE 已保留有效路径、失败分支与修订提示。

@@ -114,6 +114,6 @@ scope 由调用者声明，包含选择域与适用范围。相同键的更新�
 
 ### 依据范围
 
-本版是对既有 JJ、ATMS、Datomic、PROV 和事件溯源启发的候选修订；来源身份和此前阅读边界见[source-inventory](../docs/research/change-graph-task-state/source-inventory.md)，没有新做文献优先性核验。相对 MAGE、StateMem、ESAA 的重叠仍以此前核验为准，本轮不产生“近邻无法表达”的新结论。
+本版是对既有 JJ、ATMS、Datomic、PROV 和事件溯源启发的候选修订；来源身份和此前阅读边界见[source-inventory](../design/change-graph-task-state/source-inventory.md)，没有新做文献优先性核验。相对 MAGE、StateMem、ESAA 的重叠仍以此前核验为准，本轮不产生“近邻无法表达”的新结论。
 
 </details>

@@ -30,7 +30,7 @@ Datomic 特别强调已发生事务不能任意拆分或合并，因为会改变
 
 原始资料位于当前隔离工作树的仓库相对路径 `artifacts/research-evidence/task-state-primitives-2026-10-14/`。含 3 份固定 JJ 文档、2 份 Datomic 提取、PROV、事件溯源提取及 ATMS 作者 PDF，共 8 份来源文件；manifest.json 记录 URL、状态、原响应 SHA256。所有获取成功，原文被忽略，不提交。没有代理服务、付费调用或原文上传。
 
-JJ 固定 HEAD：`02afa7cab7ab706ec05fc9e8aab7b4ff9a3cd11a`。其余官方动态页面按 2026-10-14 保存校验值，不当作固定软件版本。PROV 固定 2013 Recommendation URL。学术身份与正式链接唯一登记在[source-inventory](../docs/research/change-graph-task-state/source-inventory.md)的 P 系列。
+JJ 固定 HEAD：`02afa7cab7ab706ec05fc9e8aab7b4ff9a3cd11a`。其余官方动态页面按 2026-10-14 保存校验值，不当作固定软件版本。PROV 固定 2013 Recommendation URL。学术身份与正式链接唯一登记在[source-inventory](../design/change-graph-task-state/source-inventory.md)的 P 系列。
 
 ## 两个候选的精确定义
 

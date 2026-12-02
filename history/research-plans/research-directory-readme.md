@@ -40,7 +40,7 @@
 
 英文工作题目：**Change-Graph-Based Task State Management and Dynamic Working Views for LLM Agents**。题目用于组织研究，不是最终投稿标题。
 
-用户于 2026-10-09 明确授权初始化本项目并继续寻找论文点子。已确定的设计出发点在[阶段性总结与设计假设](../docs/research/change-graph-task-state/design-hypothesis.md)唯一维护；本文件负责研究意图、候选贡献、当前进度与下一步。外部工作身份、发表状态与事实证据由[来源清单](../docs/research/change-graph-task-state/source-inventory.md)维护。
+用户于 2026-10-09 明确授权初始化本项目并继续寻找论文点子。已确定的设计出发点在[阶段性总结与设计假设](../docs/research/change-graph-task-state/design-hypothesis.md)唯一维护；本文件负责研究意图、候选贡献、当前进度与下一步。外部工作身份、发表状态与事实证据由[来源清单](../design/change-graph-task-state/source-inventory.md)维护。
 
 本项目与[工具反馈管理研究](../../工具反馈管理/docs/research/cache-aware-tool-observation-management/README.md)并行保存，可借鉴其中已核验资料，但具有独立的问题发现过程。此前课题的模型、任务和预算不自动成为本项目的实验选择。
 
@@ -76,7 +76,7 @@
 
 `status: active` 表示文档在使用；不表示研究假设成立或实验已获批准。
 
-本轮阅读顺序：[研究问题卡](problem-card.md)看推荐与推翻条件 → [可追溯示例](traceable-example.md)看实际表示 → [近邻核验](neighbor-review.md)看已有覆盖 → [来源清单](../docs/research/change-graph-task-state/source-inventory.md#2026-10-09-首轮核验记录)查官方证据、发表类别与阅读局限。七项机制近邻和两项中断评估来源已登记；不是穷尽性 novelty 证明。
+本轮阅读顺序：[研究问题卡](problem-card.md)看推荐与推翻条件 → [可追溯示例](traceable-example.md)看实际表示 → [近邻核验](neighbor-review.md)看已有覆盖 → [来源清单](../design/change-graph-task-state/source-inventory.md#2026-10-09-首轮核验记录)查官方证据、发表类别与阅读局限。七项机制近邻和两项中断评估来源已登记；不是穷尽性 novelty 证明。
 
 2026-10-09 核验修订：状态外置、执行树与失败提示、依赖失效均已有直接先例；下方 A/B/C 保留为初始化候选，不可作为已成立空白。示例的任务与用户更新真实，页面观察与断点为手工构造，未运行 Agent 或恢复实验。
 

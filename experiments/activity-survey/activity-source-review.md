@@ -21,7 +21,7 @@
 | GitLab 2017 数据库事故复盘 | 时间线、尝试及失败、恢复、改进清单 | 是一手事后报告，不是事故发生时的信息快照或独立审计 |
 | SWE-agent marshmallow-1867 示例 | 官方文档所嵌 14 步 JSON、工具观察、编辑拒绝与重试、提交 | 是 v0.7.0 作者示例/回放，不是新实验、长程压缩样本或独立评分通过 |
 
-正式出处、年份、venue 与版本唯一见[source-inventory 的本轮登记](../../docs/specification/change-graph-task-state/source-inventory.md#2026-10-15开发活动调查来源)。七份全文为 Meyer 的两篇论文，以及 Sillito、Ko、代码审阅、重构和恢复策略研究。作者 Work Life 博客和 CHI 恢复提示页面只作补充入口，没有冒充全文精读。
+正式出处、年份、venue 与版本唯一见[source-inventory 的本轮登记](../../history/design/change-graph-task-state/source-inventory.md#2026-10-15开发活动调查来源)。七份全文为 Meyer 的两篇论文，以及 Sillito、Ko、代码审阅、重构和恢复策略研究。作者 Work Life 博客和 CHI 恢复提示页面只作补充入口，没有冒充全文精读。
 
 ## 探索与保留
 

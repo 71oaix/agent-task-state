@@ -7,7 +7,7 @@
 
 **建议保留任务状态独立于 Context 的方向，但暂时不要把“用图保存历史”定为论文贡献。**已有工作已分别实现执行状态外置、图式记忆、失败经验复用和压缩后的任务恢复。我们更值得检验的问题是：复杂开发的条件不断变化时，怎样保存一次尝试的适用前提，让 Agent 能够正确地继续、复用或重新检查它。
 
-这是按[研究计划 v1.0](research-plan-v1.0.md)执行后的第一轮判断，不是方法定稿或实验结果。下面解释已有覆盖、剩余困难和最小验证。检索、固定版本、阅读深度与待核实项集中放在[证据说明](research-round-1-evidence.md)及[来源清单](../docs/research/change-graph-task-state/source-inventory.md)，无需先读它们才能理解本文。
+这是按[研究计划 v1.0](research-plan-v1.0.md)执行后的第一轮判断，不是方法定稿或实验结果。下面解释已有覆盖、剩余困难和最小验证。检索、固定版本、阅读深度与待核实项集中放在[证据说明](research-round-1-evidence.md)及[来源清单](../design/change-graph-task-state/source-inventory.md)，无需先读它们才能理解本文。
 
 ## 1. 已有研究解决了哪些问题
 

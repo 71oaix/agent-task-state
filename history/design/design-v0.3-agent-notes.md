@@ -32,7 +32,7 @@
 
 设计意图来自用户[阶段性总结](../docs/research/change-graph-task-state/design-hypothesis.md)、[数据库韧性设计讨论](database-resilience-discussion.md)及本聊天后续关于 JJ、摘要、版本依赖和读者分工的意见。对话吸取记录已按复制文本补齐七轮，不能沿用“接口返回五轮就是全文”的旧说法；原始个人文本不提交。
 
-直接近邻的核查见[近邻报告](neighbor-review.md)，固定来源、venue 与阅读深度见[来源清单](../docs/research/change-graph-task-state/source-inventory.md)。MAGE、StateMem、InfiAgent 已有相关原文审读，未复现；新六项参照工作尚待身份、原文与代码核验。不能把用户提供的对话里助手的评价作为文献事实，不能由组合机制宣布创新成立。
+直接近邻的核查见[近邻报告](neighbor-review.md)，固定来源、venue 与阅读深度见[来源清单](change-graph-task-state/source-inventory.md)。MAGE、StateMem、InfiAgent 已有相关原文审读，未复现；新六项参照工作尚待身份、原文与代码核验。不能把用户提供的对话里助手的评价作为文献事实，不能由组合机制宣布创新成立。
 
 历史小例是手工构造，不代表复杂开发；v0.3 中的 A/B/C 是用户情境的设计推演，不是执行证据。未选择正式实验任务、模型、次数或评分器，未运行付费实验。
 

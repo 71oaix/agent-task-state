@@ -2,7 +2,7 @@
 
 最后更新：2026-11-20
 
-本队列登记[论文讨论交接](chatgpt-conversation://6afad74d-dce4-83e9-a1a7-59c848773dfa)提及的研究线索。名称和链接来自该讨论；文末记录本轮对 StateHarness、ChainSWE 与 LongHorizon-Harness 的原始来源核对。其余条目保持待核验。既有来源记录见[来源清单](../../specification/change-graph-task-state/source-inventory.md)。
+本队列登记[论文讨论交接](chatgpt-conversation://6afad74d-dce4-83e9-a1a7-59c848773dfa)提及的研究线索。名称和链接来自该讨论；文末记录本轮对 StateHarness、ChainSWE 与 LongHorizon-Harness 的原始来源核对。其余条目保持待核验。既有来源记录见[来源清单](../../../history/design/change-graph-task-state/source-inventory.md)。
 
 | 讨论名称与候选入口 | 后续核验问题 | 状态 |
 |---|---|---|
