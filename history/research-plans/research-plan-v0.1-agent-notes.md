@@ -16,7 +16,7 @@
 5. [Zep](https://arxiv.org/abs/2501.13956)：2025 arXiv 论文入口，本轮未确认正式发表 venue；不能断言未发表。后续检查时间事实、失效、检索、评测与源码一致性。
 6. [ATIF RFC](https://github.com/harbor-framework/harbor/blob/main/rfcs/0001-trajectory-format.md)：Harbor 官方工程 RFC，页面标注2026年4月、v1.8；非学术论文。当前为可变 main 页面，采用前固定 commit 和 schema，检查工具调用、结果、子轨迹及用量引用。
 7. [SWE-EVO 论文入口](https://arxiv.org/abs/2512.18470)与[官方仓库](https://github.com/SWE-EVO/SWE-EVO)：2025 arXiv 初始记录，正式发表身份待核实；本轮阅读摘要和仓库说明，未查完整实例或运行。候选执行底座，不声称有我们所需的在线干预协议。
-8. MAGE、InfiAgent、StateMem、CAT、SKILL.state、CFRC、InterruptBench 的官方入口及前次核验见[source-inventory](../docs/research/change-graph-task-state/source-inventory.md)，信息选择和消融局限见[neighbor-review](neighbor-review.md)。此前记录不可当成此次重新核验。ContinuityBench 的直接获取限制仍保留。
+8. MAGE、InfiAgent、StateMem、CAT、SKILL.state、CFRC、InterruptBench 的官方入口及前次核验见[source-inventory](../design/change-graph-task-state/source-inventory.md)，信息选择和消融局限见[neighbor-review](neighbor-review.md)。此前记录不可当成此次重新核验。ContinuityBench 的直接获取限制仍保留。
 
 用户笔记中的 ESAA、AgentOps、From Agent Traces to Trust、Experience Memory Graph 尚需核对精确身份，未据此建立设计结论。不为了凑六篇补写论文内容。
 

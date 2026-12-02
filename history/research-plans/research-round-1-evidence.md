@@ -7,7 +7,7 @@
 
 > **2026-10-13 方向纠正：**下文保留首轮调研及当时的推论，但将研究收窄为“旧判断适用性”的建议，以及由此安排的局部对照顺序，已被用户否定并撤回。当前研究目标是可组合的基本对象与操作，见[主计划的研究主线修正](research-plan-v1.0.md)。文献核查事实保留，不能再把本文旧推荐作为当前任务范围。
 
-人类只需读[研究结论](research-round-1.md)。本文为 Agent 保留判断范围、检索与固定资产，不替代[来源清单](../docs/research/change-graph-task-state/source-inventory.md)的身份登记。核对日期：2026-10-13。当前分支 `codex/task-state-evidence-review`，研究开始基线 `a984646`；最终保存身份以 Git 历史为准。
+人类只需读[研究结论](research-round-1.md)。本文为 Agent 保留判断范围、检索与固定资产，不替代[来源清单](../design/change-graph-task-state/source-inventory.md)的身份登记。核对日期：2026-10-13。当前分支 `codex/task-state-evidence-review`，研究开始基线 `a984646`；最终保存身份以 Git 历史为准。
 
 ## 执行范围与可信度
 

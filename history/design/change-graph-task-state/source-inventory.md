@@ -1,8 +1,12 @@
 # 项目语义状态管理研究来源清单
 
+状态：已归档
+
+本清单保留早期 Change Graph 与活动研究的来源身份和核对口径。现行外部研究入口见[调研](../../../docs/survey/survey.md)。
+
 ## 近期来源登记
 
-2026-11-17：StateHarness、MemTrace、ProjectGuard / SLUMP、OpenWiki 已登记到[近期来源队列](../../survey/project-semantic-state/survey.md)。候选入口来自论文讨论交接，均待原始来源核验；本次不沿用聊天中的机制、发表身份或实验数字作为事实。下文保留既有调查及其核验日期。
+2026-11-17：StateHarness、MemTrace、ProjectGuard / SLUMP、OpenWiki 已登记到[近期来源队列](../../../docs/survey/project-semantic-state/survey.md)。候选入口来自论文讨论交接，均待原始来源核验；本次不沿用聊天中的机制、发表身份或实验数字作为事实。下文保留既有调查及其核验日期。
 
 
 ## 证据口径
@@ -15,7 +19,7 @@
 
 ## 第一批核验队列
 
-2026-10-10 新来源队列及读取纠错：用户指定[数据库韧性设计对话](../../../history/paused-topics/database-resilience-discussion.md)，接口仅返回五轮；随后用户复制文本可辨认七轮，本次连续读到末尾，补回开头两轮。对话提及 ESAA: Event Sourcing for Autonomous Agents in LLM-Based Software Engineering、Agent Trajectory Interchange Format（ATIF）、AgentOps: Enabling Observability of LLM Agents、From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents、Experience Memory Graph: One-Shot Error Correction for Agents、Zep: A Temporal Knowledge Graph Architecture for Agent Memory。遗漏段还引入 Pi Durable、LangGraph、Temporal、Phoenix、Letta、AMBER、NeMo Agent Toolkit 等来源线索；中段还有 SAMem、ExpeL、Reflexion、Agent Zero Memory、OpenTelemetry。这里只补齐线索，不把它们全部列为系统必须采用的机制。责任为助手后续官方来源核验；当前标题、作者、年份、发表 venue/类别、固定版本、机制与缺陷均待核实，未复现。下一关按问题价值、机制依据、实验证据和局限核查，不以对话内引用编号或“六篇”表述作正式文献证据。
+2026-10-10 新来源队列及读取纠错：用户指定[数据库韧性设计对话](../../paused-topics/database-resilience-discussion.md)，接口仅返回五轮；随后用户复制文本可辨认七轮，本次连续读到末尾，补回开头两轮。对话提及 ESAA: Event Sourcing for Autonomous Agents in LLM-Based Software Engineering、Agent Trajectory Interchange Format（ATIF）、AgentOps: Enabling Observability of LLM Agents、From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents、Experience Memory Graph: One-Shot Error Correction for Agents、Zep: A Temporal Knowledge Graph Architecture for Agent Memory。遗漏段还引入 Pi Durable、LangGraph、Temporal、Phoenix、Letta、AMBER、NeMo Agent Toolkit 等来源线索；中段还有 SAMem、ExpeL、Reflexion、Agent Zero Memory、OpenTelemetry。这里只补齐线索，不把它们全部列为系统必须采用的机制。责任为助手后续官方来源核验；当前标题、作者、年份、发表 venue/类别、固定版本、机制与缺陷均待核实，未复现。下一关按问题价值、机制依据、实验证据和局限核查，不以对话内引用编号或“六篇”表述作正式文献证据。
 
 以下为初始化时的历史队列。已核验条目以文末 2026-10-09 首轮记录为准；尚未覆盖的工程项目继续待核。
 
@@ -37,7 +41,7 @@
 
 ## 本地讨论来源
 
-- [阶段性总结与设计假设](../../../history/design/change-graph-task-state/design-hypothesis.md)：用户直接提供的设计结论，未经过实证验证。
+- [阶段性总结与设计假设](design-hypothesis.md)：用户直接提供的设计结论，未经过实证验证。
 - 用户复制的前序讨论：2026-10-09 已可读取包括助手回复的文本；参考链接与复制范围不完整。原始个人文本不提交、不作为实验数据。
 - 本轮项目初始化指令：授权建立研究项目并寻找论文问题，不证明创新成立。
 
@@ -49,7 +53,7 @@
 
 ## 2026-10-09 首轮核验记录
 
-核对日期均为 **2026-10-09**；责任为助手官方来源核验。没有项目复现或效果测量。“预印本已定位，正式发表未核实”不等于断言未发表。方法覆盖判断唯一见[近邻核验](../../../history/paused-topics/neighbor-review.md)；问题建议唯一见[问题卡](../../../history/paused-topics/problem-card.md)。
+核对日期均为 **2026-10-09**；责任为助手官方来源核验。没有项目复现或效果测量。“预印本已定位，正式发表未核实”不等于断言未发表。方法覆盖判断唯一见[近邻核验](../../paused-topics/neighbor-review.md)；问题建议唯一见[问题卡](../../paused-topics/problem-card.md)。
 
 | ID / 完整标题 / 作者 | 年份、venue 与类别 | 固定来源 | 实际阅读与局限 |
 |---|---|---|---|
@@ -65,20 +69,20 @@
 
 ### 固定代码与本地证据边界
 
-InterruptBench commit：`17da111e4858b93c0cab1d88f85e1735fbd1d423`（GitHub commits/main API 核对）。公开任务与代码链接固定到该 commit；局部文件及 SHA256 见[可追溯示例](../../../history/paused-topics/traceable-example.md)。本地第三方代码保存于研究工作树的忽略目录 `artifacts/research-evidence/change-graph-neighbors-2026-10-09/`，仅阅读，不上传、不运行。Eval/LICENSE 为 MIT 许可文本；这不代替网站镜像、数据或全仓逐文件许可复核。
+InterruptBench commit：`17da111e4858b93c0cab1d88f85e1735fbd1d423`（GitHub commits/main API 核对）。公开任务与代码链接固定到该 commit；局部文件及 SHA256 见[可追溯示例](../../paused-topics/traceable-example.md)。本地第三方代码保存于研究工作树的忽略目录 `artifacts/research-evidence/change-graph-neighbors-2026-10-09/`，仅阅读，不上传、不运行。Eval/LICENSE 为 MIT 许可文本；这不代替网站镜像、数据或全仓逐文件许可复核。
 
 本轮没把 ContinuityBench 的多个同名项目混作一个来源。B1 的代码入口/公开断点包仍是缺口，不能把“论文定义恢复协议”升级为“可直接下载并运行全部断点任务”。
 
 ### 下一项来源核验
 
-2026-10-10 阅读补充：沿用 N1 的 Findings of ACL 正式 PDF、N2/N5 的 arXiv v1；重新核对官方入口。N1 扩展到 §4.2 串行层级调用和 §5.2 PDF 覆盖任务及消融；N2 扩展到 §4.4 表4及附录任务/基线协议；N5 扩展到 §4 合成任务构造、§6.2 表3消融和单次运行边界。N2/N5 的正式发表状态仍未核实。本次只核查作者报告，不验证其运行数字，不构成全文代码审计或项目复现。信息选择理由与实验代表性的判断唯一维护于[近邻核验补充](../../../history/paused-topics/neighbor-review.md#2026-10-10保留信息的理由与实验证据)。
+2026-10-10 阅读补充：沿用 N1 的 Findings of ACL 正式 PDF、N2/N5 的 arXiv v1；重新核对官方入口。N1 扩展到 §4.2 串行层级调用和 §5.2 PDF 覆盖任务及消融；N2 扩展到 §4.4 表4及附录任务/基线协议；N5 扩展到 §4 合成任务构造、§6.2 表3消融和单次运行边界。N2/N5 的正式发表状态仍未核实。本次只核查作者报告，不验证其运行数字，不构成全文代码审计或项目复现。信息选择理由与实验代表性的判断唯一维护于[近邻核验补充](../../paused-topics/neighbor-review.md#2026-10-10保留信息的理由与实验证据)。
 
 进入实验前需要逐项核对拟用近邻的可运行官方代码、固定依赖、状态接口与预算核算。SKILL.state 的正式接收类别、ContinuityBench 的论坛 decision/代码发布、StateMemBench 的数据资产继续待核实。Pi Durable/Cordis/JJ/pi-context 仍是工程来源队列，未据其可用性裁定论文创新。
 
 
 ## 2026-10-12：研究计划候选来源核查
 
-核对日期2026-10-12。以下为规划所需的官方入口核验，未执行复现；采用依据与下一步见[计划执行说明](../../../history/research-plans/research-plan-v0.1-agent-notes.md)。既有论文的前次全文阅读范围不因此扩大。
+核对日期2026-10-12。以下为规划所需的官方入口核验，未执行复现；采用依据与下一步见[计划执行说明](../../research-plans/research-plan-v0.1-agent-notes.md)。既有论文的前次全文阅读范围不因此扩大。
 
 | 来源 | 类别、年份与官方证据 | 本次支持范围与未完成项 |
 |---|---|---|
@@ -94,7 +98,7 @@ InterruptBench commit：`17da111e4858b93c0cab1d88f85e1735fbd1d423`（GitHub comm
 
 ## 2026-10-13：v1.0第一轮扩展与重点核查
 
-责任：助手。以下按2026-10-13核对；待核实venue不等于断言未发表。所读版本不自动代表正式发表版。未运行任何论文实验。SWE-EVO沿既有登记补查固定README，既有N/B编号保留。检索与选择理由见[证据说明](../../../history/research-plans/research-round-1-evidence.md)，面向人类的取舍见[研究结论](../../../history/research-plans/research-round-1.md)。
+责任：助手。以下按2026-10-13核对；待核实venue不等于断言未发表。所读版本不自动代表正式发表版。未运行任何论文实验。SWE-EVO沿既有登记补查固定README，既有N/B编号保留。检索与选择理由见[证据说明](../../research-plans/research-round-1-evidence.md)，面向人类的取舍见[研究结论](../../research-plans/research-round-1.md)。
 
 | 编号/官方标题 | 作者 | 年份、venue类别与版本 | 官方证据 | 阅读与可信边界 |
 |---|---|---|---|---|
@@ -119,7 +123,7 @@ R6正式身份另见[ETH SRI官方发表页](https://www.sri.inf.ethz.ch/publica
 
 ## 2026-10-14：基本操作与组合机制来源
 
-核对日期均为2026-10-14，责任为助手。本轮提供[元操作候选](../../../history/primitives-and-operations/primitive-candidates-v0.1.md)及[操作语义与阅读范围](../../../history/primitives-and-operations/primitive-candidates-v0.1-agent-notes.md)。没有复现或模型实验；我们的组合建议与来源原有接口分别标明。
+核对日期均为2026-10-14，责任为助手。本轮提供[元操作候选](../../primitives-and-operations/primitive-candidates-v0.1.md)及[操作语义与阅读范围](../../primitives-and-operations/primitive-candidates-v0.1-agent-notes.md)。没有复现或模型实验；我们的组合建议与来源原有接口分别标明。
 
 | 编号 | 官方来源、作者与身份 | 固定版本或日期 | 阅读范围及设计用途 |
 |---|---|---|---|
@@ -133,7 +137,7 @@ R6正式身份另见[ETH SRI官方发表页](https://www.sri.inf.ethz.ch/publica
 
 ## 2026-10-14：审阅后的近邻方法复核
 
-用于[元操作候选 v0.2](../../../history/primitives-and-operations/primitive-candidates-v0.2.md)和[十项机制映射](../../../history/primitives-and-operations/primitive-candidates-v0.2-agent-notes.md)。继承原有作者、来源编号和发表身份登记；本轮没有找到新的正式接收证据，不能据此断言未发表。
+用于[元操作候选 v0.2](../../primitives-and-operations/primitive-candidates-v0.2.md)和[十项机制映射](../../primitives-and-operations/primitive-candidates-v0.2-agent-notes.md)。继承原有作者、来源编号和发表身份登记；本轮没有找到新的正式接收证据，不能据此断言未发表。
 
 | 来源 | 版本、类别与核对日期 | 本轮阅读范围与影响 |
 |---|---|---|
@@ -145,7 +149,7 @@ R6正式身份另见[ETH SRI官方发表页](https://www.sri.inf.ethz.ch/publica
 
 ## 2026-10-15：本地分类迁移，不改变来源判断
 
-当前两批共 41 个文件移至主工作区 `artifacts/agent-task-state/`，按原样文件、正文提取、参考提取、仓库快照、发表元数据和获取记录分类。迁移前后保存文件 SHA256 一致，获取清单内容不变；旧位置、现位置与逐文件 hash 查[分类说明](../../../history/reference-retired-2026-11-09/artifact-organization.md)。旧条目中的研究工作树路径保留为采集历史，不再是现存文件地址。2026-10-09 的六个 InterruptBench 快照仍在主工作区 `artifacts/worktrees/change-graph-paper/artifacts/research-evidence/change-graph-neighbors-2026-10-09/`。本轮没有重新核验论文发表状态或新增活动研究结论。
+当前两批共 41 个文件移至主工作区 `artifacts/agent-task-state/`，按原样文件、正文提取、参考提取、仓库快照、发表元数据和获取记录分类。迁移前后保存文件 SHA256 一致，获取清单内容不变；旧位置、现位置与逐文件 hash 查[分类说明](../../reference-retired-2026-11-09/artifact-organization.md)。旧条目中的研究工作树路径保留为采集历史，不再是现存文件地址。2026-10-09 的六个 InterruptBench 快照仍在主工作区 `artifacts/worktrees/change-graph-paper/artifacts/research-evidence/change-graph-neighbors-2026-10-09/`。本轮没有重新核验论文发表状态或新增活动研究结论。
 
 ## 2026-10-15：开发活动调查来源
 

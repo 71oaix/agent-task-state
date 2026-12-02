@@ -1,0 +1,9 @@
+{
+  "experiments/chainswe-fullchain/artifacts/batch-ledger.json": "52912ff071869bd0b3eda2ffff3ebadba1450335b3ab8719a804876a4e01e385",
+  "experiments/chainswe-fullchain/run.py": "297dab068052cb01ebfe341c6b32f4b96b632fe563247a4cc19fd39c633378e4",
+  "experiments/chainswe-fullchain/relay.py": "38856f3aac07c0f30cf3aafb4e6e9acc4627473796cb8f3763fd048f379c3469",
+  "experiments/chainswe-fullchain/arm.py": "c0645bfec3e8b371fe3eccdb4424be1f5738f496405b43365549bdf106183ad3",
+  "experiments/chainswe-fullchain/grade.py": "0a4952a9c65081b8fc516800658e58f0446b99f1b85bc792c054ea82fa987926",
+  "experiments/chainswe-fullchain/workspace.py": "943a4c10aab56c608c5f9a39a4e4e65f4334fc30366e6611713e958eacc2cf70",
+  "experiments/chainswe-fullchain/budget.py": "eb4cf13bc30d7f0718b706203d1628fa567f69ff59844c445572b52ad2012492"
+}

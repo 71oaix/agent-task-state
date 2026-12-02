@@ -1,6 +1,6 @@
 # 项目语义状态管理：实验协议与规格入口
 
-本入口记录已确定的首轮研究协议和待验证的系统行为。研究对象与成功判断见[研究意图](../intention/intention.md)。具体状态机制、正式样本规模和判定阈值仍待验证，当前尚无批准的系统规格及实现交接。
+本入口记录已确定的首轮研究协议和待验证的系统行为。研究对象与成功判断见[研究意图](../intention/intention.md)。主实验的具体状态机制、正式样本规模和判定阈值仍待验证。
 
 ## 首轮实验协议
 
@@ -18,12 +18,14 @@
 
 每组分别记录 Agent 是否正常交卷，以及截止时补丁的独立评分。上游额度中断仍可评估已保存的补丁。时长和完成率按实际退出原因解释。三组完整链对照固定模型线路，同模型名下的不同线路分别归档。
 
-## 实施顺序与开放设计
+## 实验积累与开放设计
 
 1. 已用公开 ChainSWE 的固定镜像、上游补丁与独立评分器完成环境校准。原生 Pi 和按作者源码移植的 A4 已完成两条链的逐题探查。作者额外对照配置和 RefactorBench 保留为候选。完整复现作者旧样本另需对应载荷和协议。
-2. StateSystem v0.1.0 是当前维护对照。它通过链接使用唯一状态来源，切题时归档任务记录。mpmath #922 已验证同一题内的状态读取与评分，具体见[实验记录](../../experiments/chainswe-baseline/state-maintenance-pilot.md)。
-3. 下一步在同一线路下按顺序逐题运行 mpmath 四题链，对照纯 Pi、A4 和 StateSystem。重点记录任务切换后更新是否到达 Agent、是否被用在行动中，以及读取、诊断和额度中断带来的开销。模型调用须遵守项目授权。
+2. StateSystem v0.1.0 保留为维护对照。它通过链接使用唯一状态来源，切题时归档任务记录。mpmath #922 已验证同一题内的状态读取与评分，具体见[早期校准记录](../../experiments/chainswe-baseline/state-maintenance-pilot.md)。
+3. 完整链管道已在 Woodwork、Babel 和 Dulwich 运行。官方线路结果和实验室 GPU 结果分别归档。逐题重开会话、使用受控前题起点、变更模型参数均应按各自条件解释，统一独立评分口径不代表它们可以并入同一对照。[官方线路索引](../../experiments/chainswe-fullchain/HANDOVER_INDEX.md) · [实验室 GPU 结果](../../experiments/chainswe-magpie-sprint/README.md)
 
 状态组织、数据结构和机制选择保持开放。自动标记失效、证据范围表达、独立验收和行动提醒是候选手段。DSH 提供机制与案例参考，LongHorizon-Harness 提供分离执行与验证的先例。旧 [Change Graph 设计](../../history/design/change-graph-task-state/)供追溯和比较，旧任务状态架构与接续安排已退出主线。
+
+[切口 2 主张复核冻结规格](../../history/maintenance/statesystem-v0.2.0.md)与后续可执行见证分别保存。前者的行区间复核已经结束探索，后者以[实验索引](../../experiments/chainswe-fullchain/HANDOVER_INDEX.md)中的见证与合体回执为证据。
 
 [StateSystem 构建方向切口 3 结案](../../history/construction/statesystem-v0.2.0-scope-mvp.md) · **CLOSED (STOP-LOSS)**。原冻结规格、阴性结果与轨迹索引已归档。

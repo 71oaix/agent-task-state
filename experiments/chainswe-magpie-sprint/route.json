@@ -1,0 +1,12 @@
+{
+  "base_url": "http://127.0.0.1:18080/v1",
+  "expected_model_id": "qwen3.8-27b",
+  "profile": "mtp4-27b-64k-q8",
+  "quantization": "Q4_K_M",
+  "context_window": 65536,
+  "max_output_tokens": 8192,
+  "mtp_n": 4,
+  "llama_cpp_build": "b12858",
+  "thinking": false,
+  "sampling": {"temperature": 0.2, "top_p": 0.95, "top_k": 20, "min_p": 0.05}
+}

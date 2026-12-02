@@ -87,7 +87,7 @@ StateMem 的方法已有 supersession 和依赖传播。本模式仅说明组合
 
 ## 证据与阅读边界
 
-统一发表身份及来源入口见[来源清单](../docs/research/change-graph-task-state/source-inventory.md)。本轮核对日期 2026-10-14：
+统一发表身份及来源入口见[来源清单](../design/change-graph-task-state/source-inventory.md)。本轮核对日期 2026-10-14：
 
 - MAGE：2026 年 arXiv v1，正式发表 venue 待核实；[§3.2 至 §3.3](https://arxiv.org/html/2606.06090v1)，原始执行树、摘要层、Grow/Compress/Maintain/Revise 及分支提示。没有运行实现或验证并发分支保证。
 - StateMem：2026 年 arXiv v1，正式发表 venue 待核实；[§5.1 至 §5.3](https://arxiv.org/html/2608.19652v1)，来源与 typed dependencies、supersession、确定性 Rechecker 及 active 状态渲染。没有运行其 benchmark。

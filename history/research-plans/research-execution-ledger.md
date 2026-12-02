@@ -9,7 +9,7 @@
 
 - 输入：交接基线 `31b6938`；研究计划 v1.1、逐关执行说明、原来源目录及已暴露材料。
 - 执行：三路公开检索和三个检索轮次；取得七份实证 PDF 全文、四种项目过程和一个 Agent 示例；区分规范、任务规格、事后报告和实际工具观察。
-- 产物：[来源筛选与覆盖](../experiments/activity-survey/activity-source-review.md)、[本轮来源身份](../docs/research/change-graph-task-state/source-inventory.md#2026-10-15开发活动调查来源)；本地查询/筛选/提取见 `artifacts/agent-task-state/analysis/2026-10-15-G1-attempt-01/`，各次获取清单见同名 acquisition-records 批次。
+- 产物：[来源筛选与覆盖](../experiments/activity-survey/activity-source-review.md)、[本轮来源身份](../design/change-graph-task-state/source-inventory.md#2026-10-15开发活动调查来源)；本地查询/筛选/提取见 `artifacts/agent-task-state/analysis/2026-10-15-G1-attempt-01/`，各次获取清单见同名 acquisition-records 批次。
 - 验收：来源有实际内容及阅读边界，探索过程有起点/变化/结果或末状态；覆盖和缺口已逐项记录，副本失败与网页可读分开。当前没有“无新类别”的饱和轮，未声称广搜结束。
 - 判定：通过首批探索准入，允许 G2。限制：无压缩轨迹、无完整 CI 重验、非行业频率样本；两保留项目尚未验证可用，G5 不能启动；这些限制不允许被用来裁掉整体研究能力。
 - 下一步：对探索材料归纳活动；新增关键类别触发 G1 定向扩展，不以现有三个操作分类。
@@ -206,7 +206,7 @@ Luna原稿通用审查发现长句和术语，却漏掉防错旁白，还建议�
 1. 仓库及本项目 AGENTS.md：权限、来源与保存规则。
 2. [研究计划 v1.1](research-plan-v1.1.md)：目标、阶段成果和验收总览。
 3. [执行与验收说明](research-plan-v1.1-agent-notes.md)：逐关检查、产物位置、判定及返工办法。
-4. [资料分类](../docs/reference/artifact-organization.md)与[source-inventory](../docs/research/change-graph-task-state/source-inventory.md)：按需定位已有资料。先看元数据和来源角色，不以旧元操作作为新活动分类。
+4. [资料分类](../docs/reference/artifact-organization.md)与[source-inventory](../design/change-graph-task-state/source-inventory.md)：按需定位已有资料。先看元数据和来源角色，不以旧元操作作为新活动分类。
 
 架构 v0.4、元操作 v0.2、旧问题卡及案例是历史依据或候选，不能覆盖当前顺序。本轮执行位置为主工作区下的 artifacts/worktrees/task-state-activities/，分支 codex/task-state-activity-research。共享主工作区被其他任务切换，后续结果以本独立研究检出为准，细节见执行账本。使用本次检出的项目入口与 Git 版本。
 
